@@ -78,7 +78,7 @@
     return { clean: make(false), noisy: make(true) };
   })();
 
-  const ragPoints = scatter(70, 11), fraudPoints = scatter(120, 23);
+  const fraudPoints = scatter(120, 23);
   const layers = [4, 6, 8, 6, 3];
 
   const draw = {
@@ -133,16 +133,6 @@
         c.globalAlpha = 1; dot(c, x, y, 7); dot(c, x + (cx - x) * f, y + (cy - y) * f, 2.5);
       }
       dot(c, cx, cy, 12);
-    },
-    rag(c, w, h, t) {
-      const qx = w * (.5 + Math.cos(t * .35) * .24), qy = h * (.5 + Math.sin(t * .5) * .24);
-      const pts = ragPoints.map(([a, b]) => { const x = w * (.05 + a * .9), y = h * (.07 + b * .86); return [x, y, Math.hypot(x - qx, y - qy)]; }).sort((a, b) => a[2] - b[2]);
-      c.lineWidth = 1.2;
-      pts.forEach(([x, y], i) => {
-        if (i < 5) { c.globalAlpha = .75; line(c, qx, qy, x, y); }
-        c.globalAlpha = i < 5 ? 1 : .32; box(c, x - 6, y - 4, 12, 8, 2); c.fill();
-      });
-      c.globalAlpha = 1; dot(c, qx, qy, 8); c.globalAlpha = .3; c.beginPath(); c.arc(qx, qy, 15 + Math.sin(t * 2) * 2, 0, TAU); c.stroke();
     },
     fraud(c, w, h, t) {
       fraudPoints.forEach(([a, b, r], i) => {
