@@ -143,7 +143,7 @@ article.card { display: flex; flex-direction: column; }
 .cols { display: flex; align-items: flex-end; gap: 8px; padding: 18px 18px 12px; }
 .cols div { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; font-size: .85rem; line-height: 1.5; font-variant-numeric: tabular-nums; }
 .cols i { width: 100%; height: calc(var(--v) * .74); background: var(--media-ink); border-radius: 4px 4px 0 0; }
-.more { min-height: 240px; }
+.more { grid-column: 1 / -1; min-height: 220px; }
 .more .big { font-size: clamp(2.1rem, 3.2vw, 3.4rem); }
 
 .about { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -178,7 +178,7 @@ article.card { display: flex; flex-direction: column; }
   .bio p { font-size: 1rem; }
   .research .title, .research article, .research .feature { grid-column: 1 / -1; }
   .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .projects .title, .project.wide, .more { grid-column: 1 / -1; }
+  .projects .title, .project.wide { grid-column: 1 / -1; }
   .projects { grid-auto-flow: dense; }
   .about { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

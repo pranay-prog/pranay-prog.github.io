@@ -47,7 +47,6 @@
 
   /* ---------- Canvas visuals (all generated, illustrative only) ---------- */
   const rng = seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const scatter = (n, seed) => { const r = rng(seed); return Array.from({ length: n }, () => [r(), r(), r()]); };
   const dot = (c, x, y, r) => { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); };
   const line = (c, x1, y1, x2, y2) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); };
   const box = (c, x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
@@ -78,7 +77,6 @@
     return { clean: make(false), noisy: make(true) };
   })();
 
-  const fraudPoints = scatter(120, 23);
   const layers = [4, 6, 8, 6, 3];
 
   const draw = {
@@ -133,29 +131,6 @@
         c.globalAlpha = 1; dot(c, x, y, 7); dot(c, x + (cx - x) * f, y + (cy - y) * f, 2.5);
       }
       dot(c, cx, cy, 12);
-    },
-    fraud(c, w, h, t) {
-      fraudPoints.forEach(([a, b, r], i) => {
-        const odd = i % 20 === 0;
-        const x = w * (odd ? .64 + a * .28 : .08 + a * .62), y = h * (odd ? .12 + b * .3 : .9 - b * .5 - a * .12) + Math.sin(t + i) * 2;
-        c.globalAlpha = odd ? 1 : .2 + r * .25; dot(c, x, y, odd ? 4.5 : 3);
-        if (odd) { c.globalAlpha = .6; c.lineWidth = 1.4; c.beginPath(); c.arc(x, y, 10 + Math.sin(t * 2 + i) * 2, 0, TAU); c.stroke(); }
-      });
-      c.globalAlpha = .55; c.setLineDash([5, 6]); c.beginPath(); c.moveTo(w * .42, 0); c.quadraticCurveTo(w * .56, h * .52, w, h * .62); c.stroke(); c.setLineDash([]);
-    },
-    invoice(c, w, h, t) {
-      const n = 5, bw = w * .3, bh = h * .105, to = [1, 0, 2, 4, null], live = (t * .7) % (n + 1);
-      const Y = i => h * (.13 + i * .185);
-      c.lineWidth = 1.6;
-      for (let i = 0; i < n; i++) {
-        c.globalAlpha = .85; box(c, w * .08, Y(i) - bh / 2, bw, bh, 4); c.fill();
-        c.globalAlpha = i === 3 ? .2 : .85; box(c, w * .62, Y(i) - bh / 2, bw, bh, 4); c.fill();
-        const on = Math.max(0, 1 - Math.abs(live - i));
-        c.globalAlpha = .35 + on * .65;
-        const x1 = w * .08 + bw, x2 = w * .62, y1 = Y(i);
-        if (to[i] === null) { c.setLineDash([4, 5]); line(c, x1 + 4, y1, x1 + w * .1, y1); c.setLineDash([]); c.beginPath(); c.arc(x1 + w * .1 + 7, y1, 5, 0, TAU); c.stroke(); }
-        else { const y2 = Y(to[i]), m = (x1 + x2) / 2; c.beginPath(); c.moveTo(x1 + 4, y1); c.bezierCurveTo(m, y1, m, y2, x2 - 4, y2); c.stroke(); }
-      }
     },
     // Speech arrives along the top; some chunks trigger a retrieval from the store below.
     stream(c, w, h, t) {
