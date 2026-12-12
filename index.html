@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pranay Jain | Machine learning and generative AI</title>
+<meta name="description" content="Pranay Jain is a Computer Science undergraduate at SRM with research and project experience in machine learning, deep learning and generative AI.">
+<meta property="og:title" content="Pranay Jain | Machine learning and generative AI">
+<meta property="og:description" content="Research and projects in machine learning, deep learning and generative AI.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4d4c43">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312110f'/%3E%3Crect x='5' y='5' width='13' height='12' rx='2.5' fill='%23d8cbb7'/%3E%3Crect x='20' y='5' width='7' height='22' rx='2.5' fill='%23d8cbb7'/%3E%3Crect x='5' y='19' width='13' height='8' rx='2.5' fill='%23857b74'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // Runs before first paint so the opening animation never flashes.
+  (function () {
+    var d = document.documentElement;
+    if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      d.classList.add('intro');
+      setTimeout(function () { d.classList.remove('intro'); }, 3500); // fail-safe
+    }
+  })();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#research">Skip to research</a>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<header class="frame home" id="top">
+  <nav class="card bar" aria-label="Main">
+    <a class="name" href="#top">PRANAY JAIN</a>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="card lead">
+    <svg class="burst" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
+    <h1>Building machine learning that’s <em>tested</em>, not guessed</h1>
+  </div>
+
+  <div class="card net">
+    <canvas data-vis="network" role="img" aria-label="Animated neural network passing signals between its layers"></canvas>
+  </div>
+
+  <section class="card work" aria-label="Selected work">
+    <a class="work-head" href="#research"><span>Selected work</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <canvas id="work-vis" data-vis="denoise" aria-hidden="true"></canvas>
+    <ul>
+      <li><a href="#denoise" data-show="denoise" class="on">SMART-Denoise</a></li>
+      <li><a href="#autoscaling" data-show="autoscale">Cloud Autoscaling</a></li>
+      <li><a href="#lora" data-show="lora">LoRa Agents</a></li>
+      <li><a href="#medrag" data-show="rag">MedRAG</a></li>
+    </ul>
+  </section>
+
+  <div class="card bio">
+    <svg class="burst small" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
+    <p>Pranay Jain is a Computer Science undergraduate at SRM Institute of Science and Technology, with a CGPA of 9.10. Research so far covers medical imaging, cloud autoscaling and multi-agent IoT systems.</p>
+  </div>
+
+  <a class="card accent contact-card" href="mailto:pranayjain2121@gmail.com">
+    <span class="top"><span>Hyderabad,<br>India</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span>
+    <span class="big">Contact <em>me</em></span>
+  </a>
+
+  <div class="card social">
+    <a href="https://github.com/pranay-prog">GitHub</a>
+    <a href="https://www.linkedin.com/in/pranay-jain-5346b7325/">LinkedIn</a>
+    <a href="mailto:pranayjain2121@gmail.com">Email</a>
+  </div>
+</header>
+
+<main>
+  <section class="frame research" id="research" aria-labelledby="research-h">
+    <div class="card title accent">
+      <h2 id="research-h">Research <em>internships</em></h2>
+      <p>Three projects at SRM Institute of Science and Technology, Chennai.</p>
+    </div>
+
+    <article class="card feature" id="denoise">
+      <div class="meta"><span>Summer Research Intern</span><span>Jun 2026 – Jul 2026</span></div>
+      <div class="result">
+        <p class="figure"><span>88.8%</span><svg viewBox="0 0 60 20" aria-hidden="true"><path d="M0 10h56M48 3l8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr">to</span><strong>92.5%</strong></p>
+        <p class="note">Pneumonia classification accuracy, before and after denoising</p>
+      </div>
+      <h3>SMART-Denoise</h3>
+      <p class="sub">Wavelet-attention dual-decoder framework for low-dose CT and X-ray denoising</p>
+      <ul class="points">
+        <li>Built a deep learning CT denoiser with 2 decoders.</li>
+        <li>Designed a 4-term hybrid loss; evaluated with PSNR and SSIM on the Mayo Clinic LDCT dataset.</li>
+      </ul>
+      <div class="foot"><span>Supervisor: Dr. Gayathri V M</span><a class="repo" href="https://github.com/pranay-prog/LDCT-DENOISING-MODEL-">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </article>
+
+    <article class="card" id="autoscaling">
+      <div class="meta"><span>Research Intern (UROP)</span><span>Oct 2026 – Present</span></div>
+      <h3>Cloud Autoscaling</h3>
+      <p class="sub">Uncertainty-aware Random Forest with G/G/k queueing</p>
+      <ul class="points">
+        <li>Trained Random Forest models to predict job runtimes across 3 job types and 4 workloads.</li>
+        <li>Sized VM capacity to meet a 95th-percentile SLA of 4 s or less, simulating clusters of 2 to 120 workers.</li>
+        <li>Ran 20-seed experiments with 95% CIs and paired t-tests; unit tests check the simulator against M/M/k theory.</li>
+      </ul>
+      <div class="foot"><span>Supervisor: Dr. Lavanya G</span><a class="repo" href="https://github.com/pranay-prog/cloud_scheduling_using_random_forest">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </article>
+
+    <article class="card" id="lora">
+      <div class="meta"><span>Research Intern</span><span>Jan 2026 – Present</span></div>
+      <h3>LoRa Agents</h3>
+      <p class="sub">Multi-agent framework for real-time environmental monitoring over LoRa IoT</p>
+      <ul class="points">
+        <li>Built a 6-agent Python pipeline for 2 live sensor streams, protected with XChaCha20-Poly1305 encryption.</li>
+        <li>Implemented Isolation Forest anomaly detection with ADWIN retraining.</li>
+        <li>Co-authored 2 paper sections in a 4-member team.</li>
+      </ul>
+      <div class="foot"><span>Supervisor: Dr. Vasanth Kumar CH</span><a class="repo" href="https://github.com/pranay-prog/Agentic-AI-Enabled-Multi-Agent-Framework-for-Real-Time-Environmental-Monitoring-over-a-LoRa-Based-Io">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </article>
+  </section>
+
+  <section class="frame projects" id="projects" aria-labelledby="projects-h">
+    <div class="card title"><h2 id="projects-h">Built to <em>learn</em></h2><p>Ten projects, all on GitHub.</p></div>
+
+    <article class="card project wide" id="medrag">
+      <canvas data-vis="rag" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>MedRAG</h3>
+        <p class="tech">Java, Spring Boot, Spring AI, OpenAI API, vector database</p>
+        <p>A RAG pipeline over drug and clinical text, with chunking, embeddings and semantic search. AI outputs are checked against retrieved sources before use, reducing hallucinated answers.</p>
+        <a class="repo" href="https://github.com/pranay-prog/MedRAG" aria-label="View code for MedRAG">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <canvas data-vis="fraud" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>Payment Fraud Detection</h3>
+        <p class="tech">Python, Pandas, NumPy, scikit-learn, Matplotlib</p>
+        <p>A classification pipeline with engineered behavioural and transaction features. Class imbalance is handled with resampling, and results are judged on precision, recall and ROC-AUC.</p>
+        <a class="repo" href="https://github.com/pranay-prog/Digital-payment-fraud-detection" aria-label="View code for Payment Fraud Detection">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <div class="bars" role="img" aria-label="95% training accuracy against 70% validation accuracy">
+        <div style="--v:95%"><span>Train</span><b>95%</b></div>
+        <div style="--v:70%"><span>Validation</span><b>70%</b></div>
+      </div>
+      <div class="body">
+        <h3>CIFAR-10 Classification</h3>
+        <p class="tech">Python, PyTorch, deep learning</p>
+        <p>A convolutional network trained on 60K images. The gap between training and validation accuracy showed overfitting, so augmentation, batch norm and dropout were added.</p>
+        <a class="repo" href="https://github.com/pranay-prog/cifar10-classification" aria-label="View code for CIFAR-10 Classification">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <canvas data-vis="invoice" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>Invoice Reconciliation</h3>
+        <p class="tech">Python, LLM API, AI agents</p>
+        <p>Agents that extract data, match invoices to purchase orders and handle exceptions, using structured prompts and output validation to flag mismatches.</p>
+        <a class="repo" href="https://github.com/pranay-prog/Autonomous-Invoice-Reconciliation-using-Multi-Agent-AI" aria-label="View code for Invoice Reconciliation">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project wide">
+      <canvas data-vis="stream" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>Streaming Live RAG</h3>
+        <p class="tech">Python, FastAPI, WebSockets, hybrid retrieval</p>
+        <p>An agent-assist system for telecom support that listens to a call piece by piece and decides when to wait, retrieve, refine or suppress. It splits compound requests into parallel searches, and re-retrieves only what a late correction changes.</p>
+        <a class="repo" href="https://github.com/pranay-prog/Streaming-Live-RAG" aria-label="View code for Streaming Live RAG">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <canvas data-vis="tree" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>LoanSense</h3>
+        <p class="tech">Python, Flask, scikit-learn, PostgreSQL, Podman</p>
+        <p>Predicts loan approval with a decision tree or logistic regression, and explains the reason for each decision. Runs as two Podman containers, with 19 automated tests.</p>
+        <a class="repo" href="https://github.com/pranay-prog/loan-approval-predictor" aria-label="View code for LoanSense">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <canvas data-vis="scrape" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>ScrapeStack</h3>
+        <p class="tech">Python, Playwright, asyncio, FastAPI, Docker</p>
+        <p>A scraping pipeline that crawls static and JavaScript pages, cleans and stores the data, and serves it through an API. One full run collects 1,000 books and 100 quotes from practice sites.</p>
+        <a class="repo" href="https://github.com/pranay-prog/scrapestack" aria-label="View code for ScrapeStack">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <div class="cols" role="img" aria-label="New investment funds registered in India per year: 79 in 2020, 148 in 2021, 200 in 2022, 216 in 2023, 280 in 2024, 346 in 2025">
+        <div><b>79</b><i style="--v:23%"></i><span>2020</span></div>
+        <div><b>148</b><i style="--v:43%"></i><span>2021</span></div>
+        <div><b>200</b><i style="--v:58%"></i><span>2022</span></div>
+        <div><b>216</b><i style="--v:62%"></i><span>2023</span></div>
+        <div><b>280</b><i style="--v:81%"></i><span>2024</span></div>
+        <div><b>346</b><i style="--v:100%"></i><span>2025</span></div>
+      </div>
+      <div class="body">
+        <h3>IndiaVC Radar</h3>
+        <p class="tech">Python, Playwright, pandas, SQLite</p>
+        <p>Collects 2,081 SEBI-registered investment funds and India’s unicorn startups, then analyses them with SQL. The chart shows new fund registrations per year.</p>
+        <a class="repo" href="https://github.com/pranay-prog/indiavc-radar" aria-label="View code for IndiaVC Radar">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project">
+      <canvas data-vis="form" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>FormPilot</h3>
+        <p class="tech">JavaScript, Chrome extension</p>
+        <p>Autofills Google Forms with a college or job profile, highlights the questions it skips and learns repeated answers. Everything stays in the browser.</p>
+        <a class="repo" href="https://github.com/pranay-prog/formpilot-extension" aria-label="View code for FormPilot">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card project wide">
+      <canvas data-vis="sunrise" aria-hidden="true"></canvas>
+      <div class="body">
+        <h3>Sunrise Coast</h3>
+        <p class="tech">TypeScript, Next.js, Supabase</p>
+        <p>Is tomorrow’s sunrise worth waking up for? Scores 48 beaches on India’s east coast for visibility and colour, using three weather models plus air-quality data, with a confidence level and the reasons why.</p>
+        <a class="repo" href="https://github.com/pranay-prog/sunrise-coast" aria-label="View code for Sunrise Coast">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </article>
+
+    <a class="card accent contact-card more" href="https://github.com/pranay-prog?tab=repositories">
+      <span class="top"><span>Everything else</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span>
+      <span class="big">More on <em>GitHub</em></span>
+    </a>
+  </section>
+
+  <section class="frame about" id="about" aria-labelledby="about-h">
+    <div class="card education">
+      <h2 id="about-h">About <em>Pranay</em></h2>
+      <div>
+        <p class="cgpa">9.10<small> / 10 CGPA</small></p>
+        <p><strong>B.Tech, Computer Science and Engineering</strong><br>SRM Institute of Science and Technology, Kattankulathur<br>Aug 2024 – May 2028</p>
+      </div>
+    </div>
+
+    <div class="card skills">
+      <h3>Skills</h3>
+      <dl>
+        <div><dt>Languages and data</dt><dd>Python, SQL, Java, C++, Pandas, NumPy, Matplotlib, Jupyter Notebook, Statistics, Probability</dd></div>
+        <div><dt>Machine learning</dt><dd>scikit-learn, PyTorch, Deep Learning, CNNs, Feature Engineering, Model Evaluation</dd></div>
+        <div><dt>NLP and GenAI</dt><dd>LLM APIs, Prompt Engineering, NLP, Sentiment Analysis, Text Classification, Hugging Face, RAG, Vector DBs</dd></div>
+        <div><dt>Engineering</dt><dd>FastAPI, Flask, REST APIs, Pytest, Unit Testing, Git, GitHub, Docker, Azure, MySQL</dd></div>
+      </dl>
+    </div>
+
+    <div class="card accent award"><p class="place">2<sup>nd</sup></p><p><strong>IdeaQuest Hackathon</strong><br>NWC Department, SRM</p></div>
+    <div class="card accent award"><p class="place">3<sup>rd</sup></p><p><strong>Founders Club Hackathon</strong><br>Out of 150+ teams, SRM</p></div>
+
+    <div class="card">
+      <div class="meta"><span>dBug Labs, SRM</span><span>Oct 2025 – Aug 2026</span></div>
+      <h3>Joint Secretary</h3>
+      <p>Coordinated technical workshops, hackathons and corporate outreach with cross-functional teams, and wrote the event plans, status updates and reports.</p>
+    </div>
+
+    <div class="card">
+      <h3>Courses</h3>
+      <p><strong>Coursera</strong><br>Supervised Machine Learning; Advanced Learning Algorithms</p>
+      <p><strong>NPTEL</strong><br>Operating Systems, Java, OOP</p>
+    </div>
+  </section>
+</main>
+
+<footer class="frame closing" id="contact">
+  <a class="card accent contact-card" href="mailto:pranayjain2121@gmail.com">
+    <span class="top"><span>pranayjain2121@gmail.com</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span>
+    <span class="big">Let’s work <em>together</em></span>
+  </a>
+  <div class="card social">
+    <a href="https://github.com/pranay-prog">GitHub</a>
+    <a href="https://www.linkedin.com/in/pranay-jain-5346b7325/">LinkedIn</a>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
