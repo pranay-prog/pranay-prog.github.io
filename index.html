@@ -185,15 +185,12 @@
     </article>
 
     <article class="card project">
-      <div class="bars" role="img" aria-label="95% training accuracy against 70% validation accuracy">
-        <div style="--v:95%"><span>Train</span><b>95%</b></div>
-        <div style="--v:70%"><span>Validation</span><b>70%</b></div>
-      </div>
+      <canvas data-vis="denoise" aria-hidden="true"></canvas>
       <div class="body">
-        <h3>CIFAR-10 Classification</h3>
-        <p class="tech">Python, PyTorch, deep learning</p>
-        <p>A convolutional network trained on 60K images. The gap between training and validation accuracy showed overfitting, so augmentation, batch norm and dropout were added.</p>
-        <a class="repo" href="https://github.com/pranay-prog/cifar10-classification" aria-label="View code for CIFAR-10 Classification">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <h3>LDCT Denoising Prototype</h3>
+        <p class="tech">Python, PyTorch, U-Net, scikit-image</p>
+        <p>A 4-level U-Net for low-dose CT denoising, trained with a hybrid loss (L1, SSIM and gradient) that keeps edges sharp. On synthetic spine phantoms with simulated noise, it raised PSNR from 21.2 to 40.0 dB and SSIM from 0.22 to 0.99, and a loader for the real Mayo Clinic data is ready.</p>
+        <a class="repo" href="https://github.com/pranay-prog/low-dose-CT-denoising-model-" aria-label="View code for LDCT Denoising Prototype">View code<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </article>
 
